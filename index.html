@@ -248,19 +248,34 @@ img {
 }
 
 /* CONTACT */
-.contact{
-  padding:60px 8%;
-  text-align:center;
+#contact {
+  padding: 50px;
+  text-align: center;
 }
 
-.contact input, 
-.contact textarea{
-  width:100%;
-  padding:12px;
-  margin:10px 0;
-  border-radius:10px;
-  border:1px solid #ccc;
+#contact form {
+  max-width: 400px;
+  margin: auto;
 }
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#contact button {
+  background: #ff0055;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
 
 /* FOOTER */
 footer{
@@ -433,13 +448,23 @@ improve my skills, and deliver creative solutions through design.
 </section>
 
 <!-- CONTACT -->
-<section class="contact" id="contact">
-<h2>Contact Me</h2>
-<input type="text" placeholder="Mohit kumar">
-<input type="email" placeholder="mohitkumare168@gmail.com">
-<textarea rows="4" placeholder="Message"></textarea>
-<button class="btn">Send Message</button>
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <form action="https://formspree.io/f/xeeloklv" method="POST">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+
+    <input type="email" name="email" placeholder="Your Email" required>
+
+    <textarea name="message" placeholder="Message
+" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+  </form>
 </section>
+
 
 <footer>
 © 2026 Mohit Premium Portfolio | All Rights Reserved
